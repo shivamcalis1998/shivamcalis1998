@@ -1,45 +1,165 @@
-<h1 align="center">Hi 👋, I'm Shivam Swami</h1>
-<h3 align="center">A passionate full stack web developer from India</h3>
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Shivam Swami, AI Full Stack Developer" />
 
-<p align="right"> <img src="https://media.tenor.com/qJ5evVs-_uUAAAAC/coding.gif" alt="shivamcalis1998" /> </p>
+  <br/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shivamcalis1998" alt="shivamcalis1998" /></a> </p>
+  <a href="https://shivamcalis1998.github.io/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shivam-swami-945473247/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="mailto:shivamswami8899@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
+  <a href="https://twitter.com/meshivam07"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=60A5FA" alt="X" /></a>
+  <a href="https://www.instagram.com/imshivmswami/"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=60A5FA" alt="Instagram" /></a>
+</div>
 
-- 🌱 I’m currently learning **full stack web development**
+<br/>
 
-- 👨‍💻My Portfolio [https://shivamcalis1998.github.io/](https://shivamcalis1998.github.io/) 
+<img src="assets/section-about.svg" width="100%" alt="About" />
 
-- 💬 Ask me about **React.js,Redux,tailwind,JavaScript,HTML,CSS,Java,DSA,**
+<table>
+<tr>
+<td width="55%" valign="top">
 
-- 📫 How to reach me **shivamswami8899@gmail.com**
+I build AI-powered products on a solid full stack foundation: React interfaces, Node.js APIs and data layers, with LLMs, retrieval and automation woven in where they create real value. I care about reliable engineering, fast user experiences, and AI features that people actually trust and use.
 
-- ⚡ Fun fact **fun**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.instagram.com/imshivmswami/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_imshivmswami" height="30" width="40" /></a>
-  <a href="https://www.linkedin.com/in/shivam-swami-945473247/" target="_blank"><img align="center" src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" height="40" width="40" /></a>
-  <a href="https://twitter.com/meshivam07" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Your Twitter" height="30" width="40" /></a>
-</p>
+<img src="https://img.shields.io/badge/Focus-AI%20%2B%20Full%20Stack-111827?style=flat-square&logo=openai&logoColor=60A5FA" alt="Focus" />
+<img src="https://img.shields.io/badge/Learning-LLM%20Apps%20%26%20System%20Design-111827?style=flat-square&logo=python&logoColor=60A5FA" alt="Learning" />
+<img src="https://img.shields.io/badge/Location-India-111827?style=flat-square&logo=googlemaps&logoColor=60A5FA" alt="Location" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20work-2563EB?style=flat-square&logo=handshake&logoColor=white" alt="Status" />
 
+</td>
+<td width="45%" valign="top">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+```ts
+const shivam = {
+  role: "AI Full Stack Developer",
+  frontend: ["React", "Redux", "Tailwind"],
+  backend: ["Node.js", "Express", "Python"],
+  data: ["MongoDB", "Firebase"],
+  ai: ["LLM APIs", "RAG", "Agents"],
+};
+```
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivamcalis1998&show_icons=true&locale=en&layout=compact" alt="shivamcalis1998" /></p>
+</td>
+</tr>
+</table>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shivamcalis1998&show_icons=true&locale=en" alt="shivamcalis1998" /></p>
+<br/>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shivamcalis1998&" alt="shivamcalis1998" /></p>
+<img src="assets/section-build.svg" width="100%" alt="What I build" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=shivamcalis1998&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**AI-Powered Products**<br/>
+Chat assistants, retrieval over private documents, content generation and workflow automation, designed around real user tasks.
 
----
-[![](https://visitcount.itsvg.in/api?id=shivamcalis1998&icon=2&color=12)](https://visitcount.itsvg.in)
+</td>
+<td width="33%" valign="top">
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/@shivamcalis) 
+**Full Stack Web Apps**<br/>
+Responsive React and Redux front ends with Node.js and Express APIs, backed by MongoDB or Firebase.
+
+</td>
+<td width="33%" valign="top">
+
+**Integration and Delivery**<br/>
+LLM API integration, streaming interfaces, authentication, deployment and a clean Git workflow from first commit to release.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/section-stack.svg" width="100%" alt="Tech stack" />
+
+<div align="center">
+  <sub>FRONTEND AND BACKEND</sub><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,nodejs,express,mongodb,firebase,java,py&theme=dark&perline=12" alt="Core stack" />
+  <br/><br/>
+  <sub>AI AND LLM</sub><br/>
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-111827?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Anthropic%20API-111827?style=for-the-badge&logo=anthropic&logoColor=D4A27F" alt="Anthropic API" />
+  <img src="https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=langchain&logoColor=1C3C3C" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-111827?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+  <br/><br/>
+  <sub>TOOLS AND DESIGN</sub><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,babel&theme=dark&perline=12" alt="Tools" />
+</div>
+
+<br/>
+
+<img src="assets/section-stats.svg" width="100%" alt="Analytics" />
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shivamcalis1998&show_icons=true&hide_border=true&bg_color=0b1020&title_color=60a5fa&icon_color=3b82f6&text_color=cbd5e1&ring_color=3b82f6&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamcalis1998&layout=compact&hide_border=true&bg_color=0b1020&title_color=60a5fa&text_color=cbd5e1" alt="Top languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivamcalis1998&hide_border=true&background=0b1020&ring=3b82f6&fire=60a5fa&currStreakNum=f1f5f9&currStreakLabel=60a5fa&sideNums=f1f5f9&sideLabels=94a3b8&dates=64748b" alt="Streak" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamcalis1998&bg_color=0b1020&color=94a3b8&line=3b82f6&point=f1f5f9&area=true&area_color=3b82f6&hide_border=true" width="100%" alt="Contribution graph" />
+</div>
+
+<br/>
+
+<img src="assets/section-work.svg" width="100%" alt="Selected work" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[AI Chat Assistant](https://github.com/shivamcalis1998)**<br/>
+A conversational assistant with streaming responses and saved chat history.<br/><br/>
+<img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/LLM%20API-111827?style=flat-square&logo=openai&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+**[Document Q&A with RAG](https://github.com/shivamcalis1998)**<br/>
+Ask questions over your own files with retrieval-grounded answers.<br/><br/>
+<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=1C3C3C" />
+<img src="https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[AI Content Tool](https://github.com/shivamcalis1998)**<br/>
+Generate and refine drafts with prompt templates and tone controls.<br/><br/>
+<img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Redux-111827?style=flat-square&logo=redux&logoColor=764ABC" />
+<img src="https://img.shields.io/badge/Tailwind-111827?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+
+</td>
+<td width="50%" valign="top">
+
+**[Full Stack Dashboard](https://github.com/shivamcalis1998)**<br/>
+Authenticated analytics dashboard with a REST API and live data.<br/><br/>
+<img src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=FFCA28" />
+<img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/section-contact.svg" width="100%" alt="Contact" />
+
+<div align="center">
+  Open to AI-focused full stack roles, freelance projects and collaborations.
+  <br/><br/>
+  <a href="mailto:shivamswami8899@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/shivam-swami-945473247/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="https://paypal.me/@shivamcalis"><img src="https://img.shields.io/badge/Support-111827?style=for-the-badge&logo=paypal&logoColor=60A5FA" alt="PayPal" /></a>
+</div>
+
+<img src="assets/footer.svg" width="100%" alt="" />
